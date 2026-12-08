@@ -320,7 +320,16 @@ ClinGen still rates weak. Every number is in [RESULTS.md](RESULTS.md), which `ma
 - **A snapshot.** ClinVar and ClinGen change every week; rerun `make data store flags results` to refresh.
 - **Speed in the browser.** About 50 ms a line: a 600-line list takes about half a minute.
 
-## License
+## License and data
 
-The code is under [Apache-2.0](LICENSE). The data comes from the sources listed in
-[Where the data lives](#where-the-data-lives), under their own terms.
+The code is under [Apache-2.0](LICENSE). The graph (`data/proofread.rl`) and the browser's copy of part of it
+(`docs/kb.json`) hold data from public sources, each shared under its own terms:
+
+| Source | Terms | Used here |
+|---|---|---|
+| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) and [MedGen](https://www.ncbi.nlm.nih.gov/medgen/), NCBI | No restrictions on use or distribution ([NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/)); please cite ClinVar, PMID [29165669](https://pubmed.ncbi.nlm.nih.gov/29165669/) | Submissions, variants and submitters, downloaded 2026-12-08 |
+| [ClinGen](https://clinicalgenome.org) gene-disease validity | [CC0 1.0](https://clinicalgenome.org/docs/terms-of-use/) | Gene-Disease Validity classifications, obtained from the Clinical Genome Resource (www.clinicalgenome.org), accessed 2026-12-08 |
+| [Mondo Disease Ontology](https://mondo.monarchinitiative.org/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Release 2026-12-01: disease names, synonyms and is_a links; is_a links no check can walk are left out |
+
+As ClinVar says of its own data, none of this is meant for diagnosis or medical decisions without review by a
+genetics professional.
