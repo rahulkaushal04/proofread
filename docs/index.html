@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proofread: check gene and condition calls against ClinGen</title>
+<meta name="description" content="Paste gene and condition pairs and see which pathogenic calls rest on a gene-disease link ClinGen rates Disputed, Refuted or Limited. Runs in your browser on Relate.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="./" aria-label="Proofread home">
+    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="5" fill="#0a0a0a"/><path d="M8 15.5V6.5h4.2a2.6 2.6 0 0 1 0 5.2H8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 17.5 15 13.5l2.5 4" fill="none" stroke="#ff5a5f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Proofread</span>
+  </a>
+  <nav aria-label="Project">
+    <a href="https://github.com/rahulkaushal04/proofread#readme">How it works</a>
+    <a href="https://github.com/rahulkaushal04/proofread/blob/main/RESULTS.md">Results</a>
+    <a href="https://github.com/rahulkaushal04/proofread">Source</a>
+  </nav>
+</header>
+
+<main>
+  <div class="title-row">
+    <div>
+      <h1>Check gene and condition calls against ClinGen</h1>
+      <p class="intro">Each line is a lab's claim that a gene causes a disease. Proofread walks Mondo's disease
+        hierarchy, inside Relate, to the nearest verdict ClinGen's experts gave on that gene.</p>
+      <p class="finding" id="finding" aria-live="polite">Paste a list, one gene and condition per line, and check it.</p>
+    </div>
+    <p class="engine" id="engine" aria-live="polite">Loading Relate in this tab…</p>
+  </div>
+
+  <div class="grid">
+    <section class="panel input" aria-labelledby="list-h">
+      <h2 id="list-h">Your list</h2>
+      <form id="form">
+        <label for="list" class="small">One pair per line: gene, then a disease name or Mondo ID, split by a comma or a tab</label>
+        <textarea id="list" name="list" rows="14" spellcheck="false" autocomplete="off"></textarea>
+        <div class="actions">
+          <button type="submit" class="primary" id="run" disabled>Check list</button>
+          <button type="button" class="secondary" id="example">Use an example list</button>
+        </div>
+      </form>
+      <dl class="counts" id="counts" aria-label="Verdicts"></dl>
+      <p class="small note">The list stays in this tab: Relate's WebAssembly build runs the check here, on ClinGen's
+        gene-disease validity curations and the Mondo disease hierarchy. A flag is a reason to review a call, not
+        proof that a variant is benign.</p>
+    </section>
+
+    <section class="panel results" aria-labelledby="res-h">
+      <div class="panel-head">
+        <h2 id="res-h">Verdicts</h2>
+        <span class="small" id="res-meta">Nothing checked yet</span>
+      </div>
+      <table id="table">
+        <thead><tr><th scope="col">Verdict</th><th scope="col">Gene</th><th scope="col">Condition in Mondo</th><th scope="col">Nearest ClinGen curation</th></tr></thead>
+        <tbody id="rows"><tr class="empty"><td colspan="4">Each line of your list shows here with the curation that decides it. Select a row to see the Mondo path.</td></tr></tbody>
+      </table>
+      <details class="cypher">
+        <summary>The Cypher this page runs in Relate, once per line</summary>
+        <pre id="cypher"></pre>
+      </details>
+    </section>
+  </div>
+
+  <section class="panel browse" aria-labelledby="browse-h">
+    <div class="panel-head">
+      <h2 id="browse-h">Findings in ClinVar, by lab</h2>
+      <span class="small" id="browse-meta">Loading…</span>
+    </div>
+    <div class="browse-grid">
+      <div class="labs">
+        <div class="search">
+          <label for="lab-q" class="small">Find a lab by name</label>
+          <input id="lab-q" type="search" placeholder="GeneDx" autocomplete="off" spellcheck="false" disabled>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Lab</th><th scope="col" class="num">Not flagged</th><th scope="col" class="num">Contradicted</th><th scope="col" class="num">Before ClinGen</th><th scope="col" class="num">Calls</th></tr></thead>
+          <tbody id="labs"></tbody>
+        </table>
+      </div>
+      <div class="lab-findings" aria-live="polite">
+        <div class="lab-head">
+          <h3 id="lab-h">Select a lab</h3>
+          <button type="button" class="secondary" id="csv" disabled>Download CSV</button>
+        </div>
+        <p class="small" id="lab-sum">Its pathogenic calls that rest on a gene-disease link ClinGen rates Disputed, Refuted, No Known or Limited, and that ClinVar does not flag yet.</p>
+        <table>
+          <thead><tr><th scope="col">ClinGen</th><th scope="col">Gene</th><th scope="col">Variant</th><th scope="col">Curated disease</th></tr></thead>
+          <tbody id="lab-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot small">
+  <p>Data: ClinGen gene-disease validity, Mondo, and the rule from <a href="https://github.com/rahulkaushal04/proofread">Proofread</a>:
+    walk up Mondo's is_a hierarchy from the condition to the nearest ClinGen curation of the gene; at the same distance,
+    supported beats contradicted beats limited. Built on <a href="https://relatedb.ai">Relate</a>.</p>
+</footer>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

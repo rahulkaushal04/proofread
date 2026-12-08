@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img"><title>In 2007 a lab reports that a variant in SCN4B causes long QT syndrome 10. In 2018 ClinGen&#x27;s experts rate the link between SCN4B and long QT syndrome Disputed. Today the 2007 call is still in ClinVar as Pathogenic, with no flag. Proofread finds 1,942 unflagged calls like it.</title><defs><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#5f6670"/></marker><marker id="a-hue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5fbf"/></marker><marker id="a-neg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b42318"/></marker><marker id="a-text" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#0a0a0a"/></marker><marker id="a-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#6941c6"/></marker><marker id="a-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#94570a"/></marker></defs>
+<circle cx="40" cy="34" r="6" fill="#0a0a0a"/>
+<text x="56" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0a0a0a" text-anchor="start">2007</text>
+<rect x="20" y="62" width="280" height="196" rx="8" fill="#ffffff" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="40" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5f6670" text-anchor="start" letter-spacing="1">A LAB REPORTS</text>
+<text x="40" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">A variant in the gene SCN4B</text>
+<text x="40" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">causes long QT syndrome 10,</text>
+<text x="40" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">a heart rhythm disease.</text>
+<rect x="40" y="188" width="92.0" height="22" rx="11" fill="#eceef1" stroke="#eceef1" stroke-width="0"/>
+<text x="86.0" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0a0a0a" text-anchor="middle">Pathogenic</text>
+<text x="40" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5f6670" text-anchor="start">Shared in ClinVar, the public archive</text>
+<circle cx="360" cy="34" r="6" fill="#0a0a0a"/>
+<text x="376" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0a0a0a" text-anchor="start">2018</text>
+<rect x="340" y="62" width="280" height="196" rx="8" fill="#ffffff" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="360" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5f6670" text-anchor="start" letter-spacing="1">EXPERTS REVIEW THE GENE</text>
+<text x="360" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">Is there good evidence that</text>
+<text x="360" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">SCN4B causes long QT</text>
+<text x="360" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">syndrome at all?</text>
+<rect x="360" y="188" width="77.2" height="22" rx="11" fill="#ffedea" stroke="#ffedea" stroke-width="0"/>
+<text x="398.6" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b42318" text-anchor="middle">Disputed</text>
+<text x="360" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5f6670" text-anchor="start">ClinGen expert panel, after review</text>
+<circle cx="680" cy="34" r="6" fill="#b42318"/>
+<text x="696" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0a0a0a" text-anchor="start">TODAY</text>
+<rect x="660" y="62" width="280" height="196" rx="8" fill="#ffffff" stroke="#b42318" stroke-width="1.8"/>
+<text x="680" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5f6670" text-anchor="start" letter-spacing="1">NOTHING HAS CHANGED</text>
+<text x="680" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">The 2007 call still says</text>
+<text x="680" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">Pathogenic. ClinVar shows</text>
+<text x="680" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#0a0a0a" text-anchor="start">no warning on it.</text>
+<rect x="680" y="188" width="92.0" height="22" rx="11" fill="#eceef1" stroke="#eceef1" stroke-width="0"/>
+<text x="726.0" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0a0a0a" text-anchor="middle">Pathogenic</text>
+<rect x="780.0" y="188" width="69.80000000000001" height="22" rx="11" fill="#ffedea" stroke="#ffedea" stroke-width="0"/>
+<text x="814.9" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b42318" text-anchor="middle">no flag</text>
+<text x="680" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5f6670" text-anchor="start">Labs, doctors and software read it</text>
+<path d="M300,160 L336,160" fill="none" stroke="#9aa1aa" stroke-width="1.5" marker-end="url(#a-faint)"/>
+<path d="M620,160 L656,160" fill="none" stroke="#9aa1aa" stroke-width="1.5" marker-end="url(#a-faint)"/>
+<rect x="20" y="282" width="920" height="52" rx="8" fill="#f2f4f7" stroke="#f2f4f7" stroke-width="1.2"/>
+<text x="40" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0a0a0a" text-anchor="start">Proofread finds 1,942 unflagged calls like this one.</text>
+<text x="468" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#5f6670" text-anchor="start">1,152 of them were last reviewed before the experts&#x27; verdict.</text>
+</svg>

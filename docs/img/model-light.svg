@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img"><title>The graph model. From ClinVar: Submitter SUBMITTED Submission, FOR Variant, IN Gene. From ClinGen: Gene HAS Curation, OF Disease. From Mondo: Disease IS_A Disease. The Submission&#x27;s CONDITION is a Disease. Proofread adds Finding nodes, ON a Submission, CITES a Curation, VIA a Disease.</title><defs><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#5f6670"/></marker><marker id="a-hue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d5fbf"/></marker><marker id="a-neg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b42318"/></marker><marker id="a-text" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#0a0a0a"/></marker><marker id="a-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#6941c6"/></marker><marker id="a-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#94570a"/></marker></defs>
+<rect x="10" y="40" width="150" height="64" rx="8" fill="#ffffff" stroke="#6941c6" stroke-width="1.6"/>
+<text x="24" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6941c6" text-anchor="start">Submitter</text>
+<text x="24" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">name, calls</text>
+<rect x="215" y="40" width="150" height="64" rx="8" fill="#ffffff" stroke="#6941c6" stroke-width="1.6"/>
+<text x="229" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6941c6" text-anchor="start">Submission</text>
+<text x="229" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">scv, evaluated</text>
+<rect x="420" y="40" width="150" height="64" rx="8" fill="#ffffff" stroke="#6941c6" stroke-width="1.6"/>
+<text x="434" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6941c6" text-anchor="start">Variant</text>
+<text x="434" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">vid, name</text>
+<rect x="625" y="40" width="150" height="64" rx="8" fill="#ffffff" stroke="#d5d9de" stroke-width="1.6"/>
+<text x="639" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0a0a0a" text-anchor="start">Gene</text>
+<text x="639" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">symbol</text>
+<rect x="830" y="40" width="160" height="64" rx="8" fill="#ffffff" stroke="#94570a" stroke-width="1.6"/>
+<text x="844" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#94570a" text-anchor="start">Curation</text>
+<text x="844" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">kind, date, report</text>
+<path d="M162,72 L212,72" fill="none" stroke="#6941c6" stroke-width="1.5" marker-end="url(#a-violet)"/>
+<text x="187.5" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#6941c6" text-anchor="middle">SUBMITTED</text>
+<path d="M367,72 L417,72" fill="none" stroke="#6941c6" stroke-width="1.5" marker-end="url(#a-violet)"/>
+<text x="392.5" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#6941c6" text-anchor="middle">FOR</text>
+<path d="M572,72 L622,72" fill="none" stroke="#6941c6" stroke-width="1.5" marker-end="url(#a-violet)"/>
+<text x="597.5" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#6941c6" text-anchor="middle">IN</text>
+<path d="M777,72 L827,72" fill="none" stroke="#94570a" stroke-width="1.5" marker-end="url(#a-warn)"/>
+<text x="802.5" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#94570a" text-anchor="middle">HAS</text>
+<rect x="830" y="250" width="160" height="64" rx="8" fill="#ffffff" stroke="#1d5fbf" stroke-width="1.6"/>
+<text x="844" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d5fbf" text-anchor="start">Disease</text>
+<text x="844" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">id, name, synonyms</text>
+<path d="M912,106 L912,247" fill="none" stroke="#94570a" stroke-width="1.5" marker-end="url(#a-warn)"/>
+<text x="920" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#94570a" text-anchor="start">OF</text>
+<path d="M960,316 C960,370 870,370 870,320" fill="none" stroke="#1d5fbf" stroke-width="1.6" marker-end="url(#a-hue)"/>
+<text x="915" y="375" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#1d5fbf" text-anchor="middle">IS_A</text>
+<path d="M275,106 L275,360 L800,360 L800,290 L827,290" fill="none" stroke="#6941c6" stroke-width="1.5" marker-end="url(#a-violet)"/>
+<text x="285" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#6941c6" text-anchor="start">CONDITION: the disease the lab named</text>
+<rect x="420" y="200" width="230" height="70" rx="8" fill="#ffffff" stroke="#0a0a0a" stroke-width="2"/>
+<text x="434" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0a0a0a" text-anchor="start">Finding</text>
+<text x="434" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#5f6670" text-anchor="start">kind, steps, timing</text>
+<path d="M450,198 L335,108" fill="none" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#a-text)" stroke-dasharray="5 4"/>
+<text x="380" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0a0a0a" text-anchor="start">ON</text>
+<path d="M620,198 L850,108" fill="none" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#a-text)" stroke-dasharray="5 4"/>
+<text x="680" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0a0a0a" text-anchor="start">CITES</text>
+<path d="M652,250 L827,272" fill="none" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#a-text)" stroke-dasharray="5 4"/>
+<text x="720" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#0a0a0a" text-anchor="start">VIA</text>
+<text x="10" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="1" font-weight="400" fill="#0a0a0a" text-anchor="start"></text>
+<rect x="10" y="396" width="69.80000000000001" height="22" rx="11" fill="#f1ecfd" stroke="#f1ecfd" stroke-width="0"/>
+<text x="44.900000000000006" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6941c6" text-anchor="middle">ClinVar</text>
+<rect x="87.80000000000001" y="396" width="69.80000000000001" height="22" rx="11" fill="#fff4d6" stroke="#fff4d6" stroke-width="0"/>
+<text x="122.70000000000002" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#94570a" text-anchor="middle">ClinGen</text>
+<rect x="165.60000000000002" y="396" width="55.0" height="22" rx="11" fill="#eaf1fb" stroke="#eaf1fb" stroke-width="0"/>
+<text x="193.10000000000002" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1d5fbf" text-anchor="middle">Mondo</text>
+<rect x="228.60000000000002" y="396" width="121.60000000000001" height="22" rx="11" fill="#eceef1" stroke="#eceef1" stroke-width="0"/>
+<text x="289.40000000000003" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0a0a0a" text-anchor="middle">Proofread adds</text>
+<text x="364.20000000000005" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5f6670" text-anchor="start">265,629 nodes, 544,211 relationships, one file: data/proofread.rl</text>
+</svg>

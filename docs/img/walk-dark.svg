@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img"><title>The example call as a path in the Relate graph. Submission SCV000022721 is FOR a variant IN the gene SCN4B, which HAS a ClinGen curation, Disputed, OF the disease long QT syndrome. The submission&#x27;s CONDITION is long QT syndrome 10, which reaches long QT syndrome in three IS_A steps. Matching disease IDs exactly finds nothing; walking the graph finds the call.</title><defs><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#9198a1"/></marker><marker id="a-hue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#6ea8fe"/></marker><marker id="a-neg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#ff7b72"/></marker><marker id="a-text" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#e6edf3"/></marker><marker id="a-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b392f0"/></marker><marker id="a-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#e3b341"/></marker></defs>
+<rect x="10" y="30" width="170" height="66" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="24" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Submission</text>
+<text x="24" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">SCV000022721</text>
+<text x="24" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Pathogenic, 2007</text>
+<rect x="225" y="30" width="175" height="66" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="239" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Variant</text>
+<text x="239" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">c.535C&gt;T</text>
+<text x="239" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">a change in SCN4B</text>
+<rect x="445" y="30" width="120" height="66" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="459" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Gene</text>
+<text x="459" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">SCN4B</text>
+<rect x="610" y="30" width="160" height="66" rx="8" fill="#161b22" stroke="#ff7b72" stroke-width="1.8"/>
+<text x="624" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Curation</text>
+<text x="624" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">Disputed</text>
+<text x="624" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">ClinGen, 2018</text>
+<rect x="815" y="30" width="175" height="66" rx="8" fill="#161b22" stroke="#6ea8fe" stroke-width="1.8"/>
+<text x="829" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Disease</text>
+<text x="829" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">long QT syndrome</text>
+<text x="829" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">MONDO:0002442</text>
+<path d="M182,63 L222,63" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a-muted)"/>
+<text x="202.5" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">FOR</text>
+<path d="M402,63 L442,63" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a-muted)"/>
+<text x="422.5" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">IN</text>
+<path d="M567,63 L607,63" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a-muted)"/>
+<text x="587.5" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">HAS</text>
+<path d="M772,63 L812,63" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a-muted)"/>
+<text x="792.5" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">OF</text>
+<path d="M95,98 L95,376" fill="none" stroke="#e6edf3" stroke-width="1.5" marker-end="url(#a-text)"/>
+<text x="105" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">CONDITION</text>
+<text x="105" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">what the lab named</text>
+<rect x="10" y="380" width="200" height="66" rx="8" fill="#161b22" stroke="#6ea8fe" stroke-width="1.8"/>
+<text x="24" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Disease</text>
+<text x="24" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">long QT syndrome 10</text>
+<text x="24" y="437" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">MONDO:0012737</text>
+<rect x="255" y="300" width="290" height="66" rx="8" fill="#161b22" stroke="#6ea8fe" stroke-width="1.8"/>
+<text x="269" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Disease</text>
+<text x="269" y="340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">isolated congenital long QT syndrome</text>
+<text x="269" y="357" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">MONDO:1060291</text>
+<rect x="560" y="210" width="225" height="66" rx="8" fill="#161b22" stroke="#6ea8fe" stroke-width="1.8"/>
+<text x="574" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">:Disease</text>
+<text x="574" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">familial long QT syndrome</text>
+<text x="574" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">MONDO:0019171</text>
+<path d="M212,413 L232,413 L232,333 L251,333" fill="none" stroke="#6ea8fe" stroke-width="2" marker-end="url(#a-hue)"/>
+<path d="M547,333 L552,333 L552,243 L556,243" fill="none" stroke="#6ea8fe" stroke-width="2" marker-end="url(#a-hue)"/>
+<path d="M787,243 L902,243 L902,100" fill="none" stroke="#6ea8fe" stroke-width="2" marker-end="url(#a-hue)"/>
+<text x="238" y="395" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6ea8fe" text-anchor="start">IS_A 1</text>
+<text x="558" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6ea8fe" text-anchor="start">IS_A 2</text>
+<text x="912" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6ea8fe" text-anchor="start">IS_A 3</text>
+<rect x="600" y="330" width="390" height="150" rx="8" fill="#1c2129" stroke="#1c2129" stroke-width="1.2"/>
+<circle cx="625" cy="364" r="10" fill="#3a1a1c"/>
+<text x="625" y="369" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ff7b72" text-anchor="middle">×</text>
+<text x="645" y="361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">Match disease IDs exactly</text>
+<text x="645" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">MONDO:0012737 is not MONDO:0002442: missed</text>
+<circle cx="625" cy="430" r="10" fill="#12261b"/>
+<text x="625" y="435" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#56d364" text-anchor="middle">✓</text>
+<text x="645" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">Walk the graph</text>
+<text x="645" y="447" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">3 IS_A steps up to ClinGen&#x27;s disease: found</text>
+<text x="645" y="466" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">36% of all findings are found only this way</text>
+<path d="M10,500 L990,500" fill="none" stroke="#353c45" stroke-width="1"/>
+<text x="10" y="526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">MATCH p = (m)-[:IS_A*0..40]-&gt;(:Disease)&lt;-[:OF]-(c:Curation)&lt;-[:HAS]-(g)</text>
+<text x="990" y="526" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">the walk, in Relate&#x27;s Cypher</text>
+</svg>

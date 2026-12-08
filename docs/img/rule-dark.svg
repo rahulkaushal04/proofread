@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img"><title>How a call is decided, in four cases. A weak verdict above the lab&#x27;s disease: a contradicted finding. Two verdicts above: the nearest one wins. A supported curation below the lab&#x27;s disease: the call is broader, not a finding. No verdict on the path: not a finding.</title><defs><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#9198a1"/></marker><marker id="a-hue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#6ea8fe"/></marker><marker id="a-neg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#ff7b72"/></marker><marker id="a-text" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#e6edf3"/></marker><marker id="a-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b392f0"/></marker><marker id="a-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#e3b341"/></marker></defs>
+<rect x="10" y="10" width="233" height="320" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">A weak verdict above</text>
+<path d="M44,182 L44,148" fill="none" stroke="#6ea8fe" stroke-width="1.6" marker-end="url(#a-hue)"/>
+<circle cx="44" cy="190" r="7" fill="#161b22" stroke="#6ea8fe" stroke-width="2"/>
+<text x="62" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">the lab&#x27;s disease</text>
+<circle cx="44" cy="138" r="7" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+<text x="62" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">a broader disease</text>
+<rect x="62" y="150" width="77.2" height="22" rx="11" fill="#3a1a1c" stroke="#3a1a1c" stroke-width="0"/>
+<text x="100.6" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ff7b72" text-anchor="middle">Disputed</text>
+<text x="38" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#6ea8fe" text-anchor="start">IS_A goes up</text>
+<path d="M28,236 L225,236" fill="none" stroke="#353c45" stroke-width="1"/>
+<rect x="28" y="250" width="173.4" height="22" rx="11" fill="#3a1a1c" stroke="#3a1a1c" stroke-width="0"/>
+<text x="114.7" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ff7b72" text-anchor="middle">Finding: contradicted</text>
+<text x="28" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">The gene&#x27;s link to the broader</text>
+<text x="28" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">disease is in doubt.</text>
+<rect x="257" y="10" width="233" height="320" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="275" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">The nearest verdict wins</text>
+<path d="M291,182 L291,96" fill="none" stroke="#6ea8fe" stroke-width="1.6" marker-end="url(#a-hue)"/>
+<circle cx="291" cy="190" r="7" fill="#161b22" stroke="#6ea8fe" stroke-width="2"/>
+<text x="309" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">the lab&#x27;s disease</text>
+<circle cx="291" cy="138" r="7" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+<text x="309" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">broader</text>
+<rect x="309" y="150" width="69.80000000000001" height="22" rx="11" fill="#2e2412" stroke="#2e2412" stroke-width="0"/>
+<text x="343.9" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e3b341" text-anchor="middle">Limited</text>
+<circle cx="291" cy="86" r="7" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+<text x="309" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">broader still</text>
+<rect x="309" y="98" width="77.2" height="22" rx="11" fill="#3a1a1c" stroke="#3a1a1c" stroke-width="0"/>
+<text x="347.6" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ff7b72" text-anchor="middle">Disputed</text>
+<path d="M275,236 L472,236" fill="none" stroke="#353c45" stroke-width="1"/>
+<rect x="275" y="250" width="136.4" height="22" rx="11" fill="#2e2412" stroke="#2e2412" stroke-width="0"/>
+<text x="343.2" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e3b341" text-anchor="middle">Finding: limited</text>
+<text x="275" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">The closer verdict is the</text>
+<text x="275" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">more specific one.</text>
+<rect x="504" y="10" width="233" height="320" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="522" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">A supported disease below</text>
+<path d="M538,182 L538,148" fill="none" stroke="#6ea8fe" stroke-width="1.6" marker-end="url(#a-hue)"/>
+<circle cx="538" cy="190" r="7" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+<text x="556" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">a narrower disease</text>
+<rect x="556" y="202" width="92.0" height="22" rx="11" fill="#12261b" stroke="#12261b" stroke-width="0"/>
+<text x="602.0" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#56d364" text-anchor="middle">Definitive</text>
+<circle cx="538" cy="138" r="7" fill="#161b22" stroke="#6ea8fe" stroke-width="2"/>
+<text x="556" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">the lab&#x27;s disease</text>
+<path d="M522,236 L719,236" fill="none" stroke="#353c45" stroke-width="1"/>
+<rect x="522" y="250" width="114.2" height="22" rx="11" fill="#12261b" stroke="#12261b" stroke-width="0"/>
+<text x="579.1" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#56d364" text-anchor="middle">Not a finding</text>
+<text x="522" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">The call is broader than a</text>
+<text x="522" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">link ClinGen supports.</text>
+<rect x="751" y="10" width="233" height="320" rx="8" fill="#161b22" stroke="#353c45" stroke-width="1.2"/>
+<text x="769" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">No verdict on the path</text>
+<path d="M785,182 L785,148" fill="none" stroke="#6ea8fe" stroke-width="1.6" marker-end="url(#a-hue)"/>
+<circle cx="785" cy="190" r="7" fill="#161b22" stroke="#6ea8fe" stroke-width="2"/>
+<text x="803" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">the lab&#x27;s disease</text>
+<circle cx="785" cy="138" r="7" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+<text x="803" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="start">a broader disease</text>
+<path d="M769,236 L966,236" fill="none" stroke="#353c45" stroke-width="1"/>
+<rect x="769" y="250" width="114.2" height="22" rx="11" fill="#262c35" stroke="#262c35" stroke-width="0"/>
+<text x="826.1" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="middle">Not a finding</text>
+<text x="769" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">ClinGen has not rated this</text>
+<text x="769" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">gene for these diseases.</text>
+</svg>
